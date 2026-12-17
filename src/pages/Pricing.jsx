@@ -4,27 +4,42 @@ import PricingCard from '../components/PricingCard/PricingCard';
 
 function Pricing() {
     const hobbyPlan = {
-        title: 'Hobby',
-        priceAmount: 'Free',
-        pricePeriod: null,
+        title: 'General Admission',
+        priceAmount: '$59',
+        pricePeriod: '/ ticket',
         includesText: 'Includes:',
-        features: ['No credit card required', 'Limited Agent requests', 'Limited Tab completions'],
-        buttonText: 'Download',
+        features: ['Standing-room access to the main floor',
+            'Full access to food & drink concessions',
+            'Digital ticket delivery straight to your phone',
+        ],
+        buttonText: 'Buy General',
         buttonVariant: 'secondary',
     };
     const proPlan = {
-        title: 'Pro',
-        priceAmount: '$20',
-        pricePeriod: '/mo.',
-        includesText: 'Everything in Hobby, plus:',
+        title: 'Front Row',
+        priceAmount: '$129',
+        pricePeriod: '/ ticket',
+        includesText: 'Everything in General, plus:',
         features: [
-            'Extended limits on Agent',
-            'Unlimited Tab completions',
-            'Background Agents',
-            'Maximum context windows',
+            'Reserved seating in the front row',
+            'Early venue entry',
+            'Express lanes for merch and bar service',
         ],
-        buttonText: 'Get Pro',
+        buttonText: 'Buy Front Row',
         buttonVariant: 'primary',
+    };
+    const premiumPlan = {
+        title: 'VIP Backstage',
+        priceAmount: '$289',
+        pricePeriod: '/ ticket',
+        includesText: 'Everything in Front Row, plus:',
+        features: [
+            'Exclusive meet & greet with the artist',
+            'Access to the private VIP & open bar',
+            'Signed tour poster',
+        ],
+        buttonText: 'Buy VIP',
+        buttonVariant: 'secondary',
     };
 
     return (
@@ -33,9 +48,10 @@ function Pricing() {
                 <strong className="text-text-primary">React App</strong> — running with Vite + Tailwind Tokens
             </p>
 
-            <div className="flex gap-6 justify-center items-start">
+            <div className="flex gap-9 justify-center items-stretch">
                 <PricingCard {...hobbyPlan} />
-                <PricingCard {...proPlan} />
+                <PricingCard {...proPlan} className="border-1 border-action-primary" />
+                <PricingCard {...premiumPlan} />        
             </div>
         </>
     );
