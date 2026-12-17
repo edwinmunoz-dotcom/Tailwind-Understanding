@@ -29,13 +29,16 @@
   /* ── Primitives — raw palette values ──
    * These define the raw colour palette. They generate classes (e.g. bg-cream-50)
    * but you should avoid using them directly — use semantic tokens instead. */
-  --color-gray-900: #111;
+  --color-green-900: #028062;
   --color-gray-700: #333;
   --color-gray-500: #666;
-  --color-cream-50:  #f7f7f4;
-  --color-cream-100: #f2f1ed;
-  --color-cream-200: #e6e5e0;
-  --color-cream-300: #D8D6CE;
+  --color-green-300: #9FD3C4;
+  --color-cream-50:  #E0E3D6;
+  --color-cream-75: #F0F3F2;
+  --color-cream-100: #DAF0EA;
+  --color-cream-150: #3FA488;
+  --color-cream-200: #DEE0D5;
+  --color-cream-300: #3FA488;
   --color-ink:       #26251e;
   --color-ink-50:    rgba(38, 37, 30, 0.5);
 
@@ -47,8 +50,8 @@
   --color-text-primary:   var(--color-ink);
   --color-text-muted:     var(--color-ink-50);
   --color-text-secondary: var(--color-gray-500);
-  --color-action-primary:          var(--color-gray-900);
-  --color-action-primary-hover:    var(--color-gray-700);
+  --color-action-primary:          var(--color-green-900);
+  --color-action-primary-hover:    var(--color-green-300);
   --color-action-secondary:        var(--color-cream-200);
   --color-action-secondary-hover:  var(--color-cream-300);
 
@@ -64,4 +67,12 @@
    * --font-{name} → font-{name}
    * e.g. --font-sans → font-sans (applied on <body> in index.html) */
   --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+body {
+  background-image:
+    url('/mikro-background.png'), 
+    radial-gradient(ellipse at center, #f0f0ec 0%, #285243 100%);
+  background-position: right 40px bottom 40px, center;
+  background-size: 260px auto, cover;
+  background-repeat: no-repeat, no-repeat;
 }
